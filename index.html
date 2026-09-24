@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaveri R - Resume</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #e9e9e9;
+            color: #111;
+        }
+
+        .resume {
+            width: 900px;
+            min-height: 1273px;
+            margin: 20px auto;
+            display: grid;
+            grid-template-columns: 255px 645px;
+            background: white;
+            box-shadow: 0 0 12px rgba(0,0,0,0.20);
+        }
+
+        .left {
+            background: #050505;
+            color: white;
+            padding: 25px 22px;
+        }
+
+        .photo-container {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .profile-photo {
+            width: 125px;
+            height: 125px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid white;
+        }
+
+        .name {
+            text-align: center;
+            font-size: 20px;
+            font-weight: bold;
+            margin-top: 8px;
+        }
+
+        .role {
+            text-align: center;
+            font-size: 11px;
+            margin-top: 4px;
+            color: #ddd;
+        }
+
+        .side-section {
+            margin-top: 27px;
+        }
+
+        .side-title {
+            font-size: 11px;
+            font-weight: bold;
+            letter-spacing: 0.7px;
+            margin-bottom: 8px;
+            padding-bottom: 5px;
+            border-bottom: 1px solid #777;
+        }
+
+        .contact-item {
+            margin-bottom: 10px;
+        }
+
+        .contact-label {
+            font-size: 8px;
+            color: #aaa;
+            margin-bottom: 2px;
+        }
+
+        .contact-value {
+            font-size: 8.5px;
+            line-height: 1.35;
+            word-break: break-word;
+        }
+
+        .contact-value a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .skill-list {
+            list-style: none;
+        }
+
+        .skill-list li {
+            font-size: 8.5px;
+            margin-bottom: 6px;
+            line-height: 1.3;
+        }
+
+        .skill-list li::before {
+            content: "•";
+            margin-right: 6px;
+            color: #fff;
+        }
+
+        .language {
+            display: flex;
+            justify-content: space-between;
+            font-size: 8.5px;
+            margin-bottom: 7px;
+        }
+
+        .hobbies {
+            font-size: 8.5px;
+            line-height: 1.8;
+        }
+
+        .right {
+            padding: 35px 38px 30px 35px;
+            background: #fff;
+        }
+
+        .section {
+            margin-bottom: 25px;
+        }
+
+        .section-title {
+            font-size: 12px;
+            font-weight: bold;
+            margin-bottom: 9px;
+            letter-spacing: 0.5px;
+        }
+
+        .section-title::after {
+            content: "";
+            display: block;
+            width: 100%;
+            height: 1px;
+            background: #111;
+            margin-top: 4px;
+        }
+
+        .summary {
+            font-size: 9px;
+            line-height: 1.55;
+            text-align: justify;
+        }
+
+        .education-item {
+            margin-bottom: 13px;
+        }
+
+        .education-title {
+            font-size: 9.5px;
+            font-weight: bold;
+            margin-bottom: 3px;
+        }
+
+        .education-place {
+            font-size: 8.5px;
+            margin-bottom: 2px;
+        }
+
+        .education-details {
+            font-size: 8px;
+            line-height: 1.4;
+        }
+
+        .education-year {
+            float: right;
+            font-size: 8px;
+        }
+
+        .project {
+            margin-bottom: 13px;
+        }
+
+        .project-title {
+            font-size: 9.5px;
+            font-weight: bold;
+            margin-bottom: 3px;
+        }
+
+        .project-tech {
+            font-size: 8px;
+            color: #444;
+            margin-bottom: 3px;
+        }
+
+        .project-description {
+            font-size: 8.2px;
+            line-height: 1.45;
+            text-align: justify;
+        }
+
+        .right-skills {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            column-gap: 25px;
+            row-gap: 8px;
+        }
+
+        .skill-category {
+            font-size: 8.5px;
+            line-height: 1.5;
+        }
+
+        .skill-category strong {
+            font-size: 8.5px;
+        }
+
+        .simple-list {
+            padding-left: 15px;
+        }
+
+        .simple-list li {
+            font-size: 8.5px;
+            margin-bottom: 6px;
+            line-height: 1.35;
+        }
+
+        .activity {
+            font-size: 8.5px;
+            line-height: 1.45;
+            margin-bottom: 7px;
+        }
+
+        .hobby-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .hobby {
+            font-size: 8.5px;
+        }
+
+        @media print {
+            body {
+                background: white;
+            }
+
+            .resume {
+                margin: 0;
+                box-shadow: none;
+            }
+
+            @page {
+                size: A4;
+                margin: 0;
+            }
+        }
+
+        @media(max-width: 900px) {
+            .resume {
+                width: 100%;
+                grid-template-columns: 29% 71%;
+            }
+
+            .left {
+                padding: 20px 15px;
+            }
+
+            .right {
+                padding: 25px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="resume">
+
+    <aside class="left">
+
+        <div class="photo-container">
+            <img src="1BI25CS407.jpg" alt="Kaveri R" class="profile-photo">
+        </div>
+
+        <div class="name">
+            Kaveri R
+        </div>
+
+        <div class="role">
+            Computer Science & Engineering Student
+        </div>
+
+        <div class="side-section">
+            <div class="side-title">
+                CONTACT
+            </div>
+
+            <div class="contact-item">
+                <div class="contact-label">EMAIL</div>
+                <div class="contact-value">
+                    <a href="mailto:rkaveri704@gmail.com">
+                        rkaveri704@gmail.com
+                    </a>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <div class="contact-label">PHONE</div>
+                <div class="contact-value">
+                    +91 6363834462
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <div class="contact-label">LOCATION</div>
+                <div class="contact-value">
+                    Bengaluru, Karnataka
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <div class="contact-label">GITHUB</div>
+                <div class="contact-value">
+                    <a href="https://github.com/Kaveri-R-eng" target="_blank">
+                        github.com/Kaveri-R-eng
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="side-section">
+            <div class="side-title">
+                LANGUAGES
+            </div>
+
+            <div class="language">
+                <span>English</span>
+                <span>Fluent</span>
+            </div>
+
+            <div class="language">
+                <span>Hindi</span>
+                <span>Good</span>
+            </div>
+
+            <div class="language">
+                <span>Telugu</span>
+                <span>Fluent</span>
+            </div>
+        </div>
+
+        <div class="side-section">
+            <div class="side-title">
+                TECHNICAL SKILLS
+            </div>
+
+            <ul class="skill-list">
+                <li>C</li>
+                <li>Java</li>
+                <li>Python Basics</li>
+                <li>SQL</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript Basics</li>
+                <li>DBMS</li>
+                <li>Data Structures Basics</li>
+                <li>Machine Learning Basics</li>
+            </ul>
+        </div>
+
+        <div class="side-section">
+            <div class="side-title">
+                SOFT SKILLS
+            </div>
+
+            <ul class="skill-list">
+                <li>Communication</li>
+                <li>Teamwork</li>
+                <li>Problem Solving</li>
+                <li>Time Management</li>
+                <li>Adaptability</li>
+            </ul>
+        </div>
+
+        <div class="side-section">
+            <div class="side-title">
+                HOBBIES
+            </div>
+
+            <div class="hobbies">
+                Singing<br>
+                Dancing<br>
+                Cooking<br>
+                Home Remedies
+            </div>
+        </div>
+
+    </aside>
+
+    <main class="right">
+
+        <section class="section">
+            <div class="section-title">
+                SUMMARY
+            </div>
+
+            <p class="summary">
+                Motivated Computer Science and Engineering student with an
+                interest in software development, databases, cybersecurity
+                and machine learning. Currently pursuing B.E. in Computer
+                Science and Engineering at Bangalore Institute of Technology.
+                Interested in learning new technologies, building practical
+                projects and improving problem-solving and communication
+                skills through hands-on experience.
+            </p>
+        </section>
+
+        <section class="section">
+            <div class="section-title">
+                EDUCATION
+            </div>
+
+            <div class="education-item">
+                <div class="education-title">
+                    Diploma in Computer Science & Engineering
+                    <span class="education-year">2022 – 2025</span>
+                </div>
+
+                <div class="education-place">
+                    SJP Government Polytechnic
+                </div>
+
+                <div class="education-details">
+                    Completed Diploma in CSE with a CGPA of
+                    <strong>9.38 / 10</strong>.
+                </div>
+            </div>
+
+            <div class="education-item">
+                <div class="education-title">
+                    B.E. – Computer Science & Engineering
+                    <span class="education-year">2025 – 2028</span>
+                </div>
+
+                <div class="education-place">
+                    Bangalore Institute of Technology (BIT)
+                </div>
+
+                <div class="education-details">
+                    2nd Year CGPA:
+                    <strong>7.6 / 10</strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-title">
+                PROJECTS
+            </div>
+
+            <div class="project">
+                <div class="project-title">
+                    Prometheum Opus — Minor Project
+                </div>
+
+                <div class="project-tech">
+                    Next.js | React | TypeScript | Python | AI/ML |
+                    PostgreSQL | Docker
+                </div>
+
+                <div class="project-description">
+                    Currently working on an AI-powered social-media and
+                    content intelligence platform designed to support
+                    content processing, campaign management, scheduling,
+                    analytics and ML-assisted optimisation.
+                </div>
+            </div>
+
+            <div class="project">
+                <div class="project-title">
+                    Stock Prediction using Linear Regression
+                </div>
+
+                <div class="project-tech">
+                    Python | Pandas | NumPy | Scikit-learn
+                </div>
+
+                <div class="project-description">
+                    Developed a mini project using linear regression to
+                    study historical stock data and generate basic
+                    prediction results.
+                </div>
+            </div>
+
+            <div class="project">
+                <div class="project-title">
+                    Photo DBMS
+                </div>
+
+                <div class="project-tech">
+                    DBMS | SQL | Database Concepts
+                </div>
+
+                <div class="project-description">
+                    Developed a database-oriented project for organizing
+                    and managing photo-related information using database
+                    management concepts.
+                </div>
+            </div>
+
+            <div class="project">
+                <div class="project-title">
+                    Sports Management System
+                </div>
+
+                <div class="project-tech">
+                    Database | SQL | Basic Web Development
+                </div>
+
+                <div class="project-description">
+                    Developed a system for managing sports information,
+                    participants and related records using structured
+                    database operations.
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-title">
+                SKILLS
+            </div>
+
+            <div class="right-skills">
+
+                <div class="skill-category">
+                    <strong>Programming</strong><br>
+                    C<br>
+                    Java<br>
+                    Python Basics<br>
+                    SQL
+                </div>
+
+                <div class="skill-category">
+                    <strong>Web Development</strong><br>
+                    HTML<br>
+                    CSS<br>
+                    JavaScript Basics<br>
+                    Web Development Basics
+                </div>
+
+                <div class="skill-category">
+                    <strong>Database / CS</strong><br>
+                    DBMS<br>
+                    SQL<br>
+                    Data Structures Basics<br>
+                    OOP Basics
+                </div>
+
+                <div class="skill-category">
+                    <strong>Machine Learning</strong><br>
+                    Linear Regression<br>
+                    NumPy<br>
+                    Pandas<br>
+                    Scikit-learn Basics
+                </div>
+
+                <div class="skill-category">
+                    <strong>Tools</strong><br>
+                    Git & GitHub<br>
+                    Jira<br>
+                    Docker<br>
+                    Jupyter Notebook
+                </div>
+
+                <div class="skill-category">
+                    <strong>Software</strong><br>
+                    Adobe<br>
+                    MS Word<br>
+                    PowerPoint<br>
+                    Excel
+                </div>
+
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-title">
+                CERTIFICATIONS
+            </div>
+
+            <ul class="simple-list">
+                <li>Cisco Beginner Course</li>
+                <li>Infosys NLP Course</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <div class="section-title">
+                ACTIVITIES
+            </div>
+
+            <div class="activity">
+                <strong>Cognizant:</strong>
+                Participated in an overview and interview-skills focused
+                activity.
+            </div>
+
+            <div class="activity">
+                <strong>Infosys 2024 Summit:</strong>
+                Participated in the Infosys 2024 Summit and gained exposure
+                to industry and technology discussions.
+            </div>
+
+            <div class="activity">
+                Participated in technical learning activities, project work
+                and technology-focused sessions.
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-title">
+                HOBBIES
+            </div>
+
+            <div class="hobby-list">
+                <div class="hobby">Singing</div>
+                <div class="hobby">Dancing</div>
+                <div class="hobby">Cooking</div>
+                <div class="hobby">Home Remedies</div>
+            </div>
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>

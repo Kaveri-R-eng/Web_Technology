@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kaveri R - Resume</title>
+
+<style>
+
+/* ==============================
+   RESET
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #e5e5e5;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #111;
+}
+
+
+/* ==============================
+   RESUME CONTAINER
+================================ */
+
+.resume {
+    width: 900px;
+    min-height: 1273px;
+    margin: 25px auto;
+    background: white;
+    display: grid;
+    grid-template-columns: 265px 1fr;
+    box-shadow: 0 0 15px rgba(0,0,0,0.15);
+}
+
+
+/* ==============================
+   LEFT SIDEBAR
+================================ */
+
+.sidebar {
+    background: #050505;
+    color: white;
+    padding: 28px 25px;
+}
+
+
+/* ==============================
+   PROFILE
+================================ */
+
+.profile {
+    text-align: center;
+}
+
+.profile img {
+    width: 145px;
+    height: 175px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid white;
+    margin-bottom: 12px;
+}
+
+.profile h1 {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.profile .role {
+    font-size: 12px;
+    color: #ddd;
+}
+
+
+/* ==============================
+   SIDEBAR HEADINGS
+================================ */
+
+.side-title {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-top: 28px;
+    margin-bottom: 12px;
+    border-bottom: 1px solid #777;
+    padding-bottom: 6px;
+}
+
+
+/* ==============================
+   CONTACT
+================================ */
+
+.contact-item {
+    margin-bottom: 10px;
+}
+
+.contact-label {
+    font-size: 9px;
+    color: #aaa;
+    margin-bottom: 2px;
+}
+
+.contact-value {
+    font-size: 10px;
+    line-height: 1.4;
+    word-break: break-word;
+}
+
+
+/* ==============================
+   SIDEBAR LIST
+================================ */
+
+.sidebar ul {
+    padding-left: 15px;
+}
+
+.sidebar li {
+    font-size: 10px;
+    margin-bottom: 7px;
+    line-height: 1.35;
+}
+
+
+/* ==============================
+   SKILLS
+================================ */
+
+.skill-group {
+    margin-bottom: 12px;
+}
+
+.skill-group-title {
+    font-size: 10px;
+    font-weight: bold;
+    color: #ddd;
+    margin-bottom: 5px;
+}
+
+.skill-group p {
+    font-size: 9px;
+    color: #eee;
+    line-height: 1.6;
+}
+
+
+/* ==============================
+   MAIN CONTENT
+================================ */
+
+.main {
+    padding: 35px 38px;
+}
+
+
+/* ==============================
+   SECTION
+================================ */
+
+.section {
+    margin-bottom: 25px;
+}
+
+.section-title {
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+    border-bottom: 1.5px solid #111;
+    padding-bottom: 5px;
+}
+
+
+/* ==============================
+   SUMMARY
+================================ */
+
+.summary {
+    font-size: 10px;
+    line-height: 1.6;
+    color: #333;
+    text-align: justify;
+}
+
+
+/* ==============================
+   EDUCATION
+================================ */
+
+.education-item {
+    margin-bottom: 15px;
+}
+
+.education-title {
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 3px;
+}
+
+.education-college {
+    font-size: 10px;
+    color: #333;
+    margin-bottom: 3px;
+}
+
+.education-details {
+    font-size: 9px;
+    color: #555;
+    line-height: 1.5;
+}
+
+.education-date {
+    float: right;
+    font-size: 9px;
+    color: #444;
+}
+
+
+/* ==============================
+   PROJECTS
+================================ */
+
+.project {
+    margin-bottom: 17px;
+}
+
+.project-title {
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.project-tech {
+    font-size: 9px;
+    font-style: italic;
+    color: #555;
+    margin-bottom: 4px;
+}
+
+.project ul {
+    padding-left: 17px;
+}
+
+.project li {
+    font-size: 9.5px;
+    line-height: 1.5;
+    margin-bottom: 3px;
+}
+
+
+/* ==============================
+   CERTIFICATIONS
+================================ */
+
+.certificates {
+    padding-left: 17px;
+}
+
+.certificates li {
+    font-size: 9.5px;
+    margin-bottom: 7px;
+    line-height: 1.4;
+}
+
+
+/* ==============================
+   ACTIVITIES
+================================ */
+
+.activities {
+    padding-left: 17px;
+}
+
+.activities li {
+    font-size: 9.5px;
+    margin-bottom: 7px;
+    line-height: 1.4;
+}
+
+
+/* ==============================
+   INTERESTS
+================================ */
+
+.interests {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+.interest {
+    font-size: 9px;
+    padding: 7px;
+    border: 1px solid #aaa;
+    text-align: center;
+}
+
+
+/* ==============================
+   LINKS
+================================ */
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+
+/* ==============================
+   PRINT
+================================ */
+
+@media print {
+
+    body {
+        background: white;
+    }
+
+    .resume {
+        margin: 0;
+        box-shadow: none;
+    }
+
+    @page {
+        size: A4;
+        margin: 0;
+    }
+}
+
+
+/* ==============================
+   MOBILE
+================================ */
+
+@media(max-width: 900px) {
+
+    .resume {
+        width: 100%;
+        margin: 0;
+        grid-template-columns: 230px 1fr;
+    }
+
+}
+
+@media(max-width: 650px) {
+
+    .resume {
+        display: block;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .main {
+        width: 100%;
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<div class="resume">
+
+
+<!-- =====================================================
+     LEFT SIDEBAR
+===================================================== -->
+
+<aside class="sidebar">
+
+
+    <!-- PROFILE -->
+
+    <div class="profile">
+
+        <!--
+            PUT YOUR PHOTO HERE
+
+            Keep the image in the same folder
+            as this HTML file and name it:
+
+            profile.jpg
+        -->
+
+        <img src="profile.jpg" alt="Kaveri R">
+
+        <h1>Kaveri R</h1>
+
+        <div class="role">
+            Computer Science & Engineering Student
+        </div>
+
+    </div>
+
+
+    <!-- CONTACT -->
+
+    <div class="side-title">
+        CONTACT
+    </div>
+
+
+    <div class="contact-item">
+
+        <div class="contact-label">
+            EMAIL
+        </div>
+
+        <div class="contact-value">
+            <a href="mailto:rkaveri704@gmail.com">
+                rkaveri704@gmail.com
+            </a>
+        </div>
+
+    </div>
+
+
+    <div class="contact-item">
+
+        <div class="contact-label">
+            PHONE
+        </div>
+
+        <div class="contact-value">
+            +91 6363834462
+        </div>
+
+    </div>
+
+
+    <div class="contact-item">
+
+        <div class="contact-label">
+            LOCATION
+        </div>
+
+        <div class="contact-value">
+            Bengaluru, Karnataka, India
+        </div>
+
+    </div>
+
+
+    <div class="contact-item">
+
+        <div class="contact-label">
+            GITHUB
+        </div>
+
+        <div class="contact-value">
+
+            <a
+                href="https://github.com/Kaveri-R-eng"
+                target="_blank"
+            >
+                github.com/Kaveri-R-eng
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- LANGUAGES -->
+
+    <div class="side-title">
+        LANGUAGES
+    </div>
+
+    <ul>
+
+        <li>English</li>
+        <li>Kannada</li>
+        <li>Hindi</li>
+
+    </ul>
+
+
+    <!-- SKILLS -->
+
+    <div class="side-title">
+        SKILLS
+    </div>
+
+
+    <div class="skill-group">
+
+        <div class="skill-group-title">
+            PROGRAMMING
+        </div>
+
+        <p>
+            C, C++, Java, Python
+        </p>
+
+    </div>
+
+
+    <div class="skill-group">
+
+        <div class="skill-group-title">
+            WEB DEVELOPMENT
+        </div>
+
+        <p>
+            HTML, CSS, JavaScript,
+            Basic Web Development
+        </p>
+
+    </div>
+
+
+    <div class="skill-group">
+
+        <div class="skill-group-title">
+            DATABASE
+        </div>
+
+        <p>
+            SQL, DBMS, MySQL
+        </p>
+
+    </div>
+
+
+    <div class="skill-group">
+
+        <div class="skill-group-title">
+            TOOLS
+        </div>
+
+        <p>
+            Git, GitHub, VS Code
+        </p>
+
+    </div>
+
+
+    <div class="skill-group">
+
+        <div class="skill-group-title">
+            SOFT SKILLS
+        </div>
+
+        <p>
+            Communication,
+            Teamwork,
+            Problem Solving,
+            Time Management
+        </p>
+
+    </div>
+
+
+    <!-- INTERESTS -->
+
+    <div class="side-title">
+        INTERESTS
+    </div>
+
+    <ul>
+
+        <li>Networking</li>
+        <li>Database</li>
+        <li>Web Development</li>
+        <li>Cybersecurity</li>
+
+    </ul>
+
+
+</aside>
+
+
+
+<!-- =====================================================
+     MAIN CONTENT
+===================================================== -->
+
+<main class="main">
+
+
+    <!-- SUMMARY -->
+
+    <section class="section">
+
+        <div class="section-title">
+            SUMMARY
+        </div>
+
+
+        <p class="summary">
+
+            Motivated Computer Science and Engineering student
+            currently pursuing engineering at Bangalore Institute
+            of Technology. Interested in networking, databases,
+            web development and emerging technologies. Possess
+            a foundation in programming, database management and
+            web development with hands-on experience through
+            academic and mini projects. Interested in learning
+            new technologies, solving problems and working
+            collaboratively on technical projects.
+
+        </p>
+
+    </section>
+
+
+
+    <!-- EDUCATION -->
+
+    <section class="section">
+
+        <div class="section-title">
+            EDUCATION
+        </div>
+
+
+        <div class="education-item">
+
+
+            <div class="education-title">
+
+                Bachelor of Engineering /
+                B.Tech - Computer Science & Engineering
+
+                <span class="education-date">
+                    2025 - 2028
+                </span>
+
+            </div>
+
+
+            <div class="education-college">
+
+                Bangalore Institute of Technology (BIT)
+
+            </div>
+
+
+            <div class="education-details">
+
+                2nd Year CGPA:
+                <strong>7.6 / 10</strong>
+
+            </div>
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- PROJECTS -->
+
+    <section class="section">
+
+        <div class="section-title">
+            PROJECTS
+        </div>
+
+
+
+        <!-- PROJECT 1 -->
+
+        <div class="project">
+
+            <div class="project-title">
+
+                DBMS Sports Management System
+
+            </div>
+
+
+            <div class="project-tech">
+
+                SQL | DBMS | Database Management
+
+            </div>
+
+
+            <ul>
+
+                <li>
+                    Developed a database-oriented sports management
+                    system for organizing sports-related information.
+                </li>
+
+                <li>
+                    Designed and managed structured data using
+                    database concepts and SQL.
+                </li>
+
+                <li>
+                    Applied DBMS concepts including tables,
+                    relationships and queries.
+                </li>
+
+            </ul>
+
+        </div>
+
+
+
+        <!-- PROJECT 2 -->
+
+        <div class="project">
+
+            <div class="project-title">
+
+                Prometheum-Opus
+
+            </div>
+
+
+            <div class="project-tech">
+
+                Java | GitHub | Team Project
+
+            </div>
+
+
+            <ul>
+
+                <li>
+                    Currently working on Prometheum-Opus as a
+                    mini project.
+                </li>
+
+                <li>
+                    Collaborating on development tasks and
+                    exploring practical software development.
+                </li>
+
+                <li>
+                    Using GitHub for project collaboration
+                    and version control.
+                </li>
+
+            </ul>
+
+        </div>
+
+
+
+        <!-- PROJECT 3 -->
+
+        <div class="project">
+
+            <div class="project-title">
+
+                Stock Prediction using Linear Regression
+
+            </div>
+
+
+            <div class="project-tech">
+
+                Python | Linear Regression | Data Analysis
+
+            </div>
+
+
+            <ul>
+
+                <li>
+                    Developed a mini project for predicting
+                    stock-related values using linear regression.
+                </li>
+
+                <li>
+                    Applied basic machine-learning concepts
+                    and regression techniques.
+                </li>
+
+                <li>
+                    Worked with data analysis and prediction
+                    using Python.
+                </li>
+
+            </ul>
+
+        </div>
+
+
+
+        <!-- PROJECT 4 -->
+
+        <div class="project">
+
+            <div class="project-title">
+
+                AI Resume Analyzer
+
+            </div>
+
+
+            <div class="project-tech">
+
+                Python | AI | Resume Analysis
+
+            </div>
+
+
+            <ul>
+
+                <li>
+                    Worked on an AI-based resume analysis project
+                    available through GitHub.
+                </li>
+
+                <li>
+                    Explored automated analysis of resume
+                    information using software-based approaches.
+                </li>
+
+            </ul>
+
+        </div>
+
+
+
+        <!-- PROJECT 5 -->
+
+        <div class="project">
+
+            <div class="project-title">
+
+                Face Recognition
+
+            </div>
+
+
+            <div class="project-tech">
+
+                Python | Computer Vision
+
+            </div>
+
+
+            <ul>
+
+                <li>
+                    Worked on a face-recognition based project
+                    as part of practical learning.
+                </li>
+
+            </ul>
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- TECHNICAL SKILLS -->
+
+    <section class="section">
+
+        <div class="section-title">
+            TECHNICAL SKILLS
+        </div>
+
+
+        <p class="summary">
+
+            <strong>Programming:</strong>
+            C, C++, Java, Python
+
+            <br>
+
+            <strong>Web:</strong>
+            HTML, CSS, JavaScript, Basic Web Development
+
+            <br>
+
+            <strong>Database:</strong>
+            SQL, DBMS, MySQL
+
+            <br>
+
+            <strong>Computer Science:</strong>
+            Data Structures, OOP Basics, Database Management,
+            Networking Basics
+
+            <br>
+
+            <strong>Tools:</strong>
+            Git, GitHub, VS Code
+
+        </p>
+
+    </section>
+
+
+
+    <!-- CERTIFICATIONS -->
+
+    <section class="section">
+
+        <div class="section-title">
+            CERTIFICATIONS
+        </div>
+
+
+        <ul class="certificates">
+
+            <li>
+                Diploma in Information Technology
+            </li>
+
+            <li>
+                Full Stack Web Development
+                Specialization
+            </li>
+
+        </ul>
+
+    </section>
+
+
+
+    <!-- POSITIONS & ACTIVITIES -->
+
+    <section class="section">
+
+        <div class="section-title">
+            POSITIONS & ACTIVITIES
+        </div>
+
+
+        <ul class="activities">
+
+            <li>
+                Participated in technical and academic
+                project activities.
+            </li>
+
+            <li>
+                Worked collaboratively on mini projects
+                and software development activities.
+            </li>
+
+            <li>
+                Participated in technical learning activities
+                related to programming and databases.
+            </li>
+
+            <li>
+                Exploring networking, database systems and
+                web development.
+            </li>
+
+            <li>
+                Practicing programming and problem-solving
+                through hands-on projects.
+            </li>
+
+        </ul>
+
+    </section>
+
+
+
+    <!-- INTERESTS -->
+
+    <section class="section">
+
+        <div class="section-title">
+            INTERESTS
+        </div>
+
+
+        <div class="interests">
+
+            <div class="interest">
+                Networking
+            </div>
+
+            <div class="interest">
+                Database
+            </div>
+
+            <div class="interest">
+                Web Development
+            </div>
+
+            <div class="interest">
+                Cybersecurity
+            </div>
+
+            <div class="interest">
+                Programming
+            </div>
+
+            <div class="interest">
+                Technology
+            </div>
+
+        </div>
+
+    </section>
+
+
+</main>
+
+</div>
+
+
+</body>
+</html>
