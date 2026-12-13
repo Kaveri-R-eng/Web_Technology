@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration</title>
+
+    <style>
+        /* Body styling */
+        body {
+            background: #f1f4f8;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Heading styling */
+        h1 {
+            color: #163a63;
+            font-size: 30px;
+            text-align: center;
+            margin-top: 30px;
+            margin-bottom: 25px;
+        }
+
+        /* Table styling */
+        table {
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border: 1px solid #d1d9e0;
+            border-radius: 8px;
+        }
+
+        /* Table cell styling */
+        td {
+            padding: 10px;
+            color: #5aa8ec;
+            font-size: 16px;
+        }
+
+        /* Input field styling */
+        input, select, textarea {
+            background: #eaeef1;
+            padding: 8px;
+            border: 1px solid #b8c5d1;
+            border-radius: 4px;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Input field width */
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        select, textarea {
+            width: 250px;
+            box-sizing: border-box;
+        }
+
+        /* Address box */
+        textarea {
+            height: 80px;
+            resize: vertical;
+        }
+
+        /* Radio and checkbox styling */
+        input[type="radio"],
+        input[type="checkbox"] {
+            accent-color: #245b8f;
+        }
+
+        /* Register button */
+        input[type="submit"] {
+            background: #245b8f;
+            color: rgb(62, 90, 248);
+            border: none;
+            padding: 10px 22px;
+            cursor: pointer;
+        }
+
+        /* Clear button */
+        input[type="reset"] {
+            background: #e5eaf0;
+            color: #263746;
+            border: 1px solid #b8c5d1;
+            padding: 10px 22px;
+            cursor: pointer;
+        }
+
+        /* Button hover effects */
+        input[type="submit"]:hover {
+            background: #163a63;
+        }
+
+        input[type="reset"]:hover {
+            background: #d5dde6;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Registration Form</h1>
+
+    <form>
+        <table>
+
+            <tr>
+                <td>Name:</td>
+                <td>
+                    <input type="text"
+                    placeholder="Enter your full name">
+                </td>
+            </tr>
+
+            <tr>
+                <td>Email:</td>
+                <td>
+                    <input type="email"
+                    placeholder="Enter your email">
+                </td>
+            </tr>
+
+            <tr>
+                <td>Password:</td>
+                <td>
+                    <input type="password"
+                    placeholder="Enter your password">
+                </td>
+            </tr>
+
+            <tr>
+                <td>Gender:</td>
+                <td>
+                    <input type="radio" name="g"> Male
+                    <input type="radio" name="g"> Female
+                </td>
+            </tr>
+
+            <tr>
+                <td>Course:</td>
+                <td>
+                    <select>
+                        <option>BCA</option>
+                        <option>B.Tech</option>
+                        <option>MCA</option>
+                        <option>B.E</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Skills:</td>
+                <td>
+                    <input type="checkbox"> HTML
+                    <input type="checkbox"> CSS<br><br>
+
+                    <input type="checkbox"> Networking<br><br>
+                    <input type="checkbox"> Unix/Linux<br><br>
+                    <input type="checkbox"> AI<br><br>
+                    <input type="checkbox"> Communication
+                </td>
+            </tr>
+
+            <tr>
+                <td>Address:</td>
+                <td>
+                    <textarea placeholder="Enter your address"></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2" style="text-align: center;">
+                    <input type="submit" value="Register">
+                    <input type="reset" value="Clear">
+                </td>
+            </tr>
+
+        </table>
+    </form>
+
+</body>
+</html>

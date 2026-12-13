@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Time Table</title>
+
+    <style>
+        body {
+            font-family: Georgia, serif;
+            background-color: #ffffff;
+            margin: 15px;
+        }
+
+        .student {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            font-size: 22px;
+            line-height: 1.4;
+            color: #222222;
+            margin: 0;
+        }
+
+        h1 {
+            text-align: center;
+            color: #364703;
+            font-size: 42px;
+            margin: 10px 0 15px;
+        }
+
+        table {
+            width: 100%;
+            table-layout: fixed;
+            margin: auto;
+            border-collapse: collapse;
+            border: 2px solid #263746;
+            background-color: #ffffff;
+        }
+
+        th, td {
+            border: 1px solid #526778;
+            text-align: center;
+            vertical-align: middle;
+            padding: 0;
+            font-size: 17px;
+            overflow-wrap: break-word;
+        }
+
+        thead th {
+            background-color: #edf1f4;
+            color: #20364d;
+            font-weight: bold;
+            padding: 10px 2px;
+            height: 38px;
+        }
+
+        td div {
+            min-height: 25px;
+            line-height: 25px;
+            border-bottom: 1px solid #d5dce2;
+        }
+
+        td div:last-child {
+            border-bottom: none;
+        }
+
+        /* Day names */
+        .day {
+            background-color: #315f80;
+            color: white;
+            font-weight: bold;
+            font-size: 18px;
+            width: 12%;
+        }
+        /* Different subject colours */
+.cns {
+    background-color: #dcecff;
+    color: #174a78;
+    font-weight: bold;
+}
+
+.ai {
+    background-color: #f0e0ff;
+    color: #663399;
+    font-weight: bold;
+}
+
+        /* Light alternating row colours */
+        tbody tr:nth-child(odd) td:not(.day):not(.tea-break):not(.lab):not(.elective):not(.free) {
+            background-color: #f4f8fb;
+        }
+
+        tbody tr:nth-child(even) td:not(.day):not(.tea-break):not(.lab):not(.elective):not(.free) {
+            background-color: #fffaf0;
+        }
+
+        /* Tea break */
+        .tea-break {
+            background-color: #eeeae3;
+            color: #263746;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        /* Lab hours */
+        .lab {
+            background-color: #f9dfd9;
+            color: #743d38;
+            font-weight: bold;
+        }
+
+        /* Elective hours */
+        .elective {
+            background-color: #e2f0d9;
+            color: #365b32;
+            font-weight: bold;
+        }
+
+        /* Free periods */
+        .free {
+            background-color: #f0f4f8;
+            color: #7b8794;
+        }
+    </style>
+</head>
+
+<body>
+
+<p class="student">Kaveri R</p>
+<p class="student">USN - 1BI25CS407</p>
+
+<h1>TIME TABLE</h1>
+
+<table>
+    <thead>
+        <tr>
+            <th>Day/Period</th>
+            <th>8:00-9:00</th>
+            <th>9:00-10:00</th>
+            <th>10:00-10:30</th>
+            <th>10:30-11:30</th>
+            <th>11:30-12:30</th>
+            <th>12:30-1:30</th>
+            <th>1:30-2:30</th>
+            <th>2:30-3:30</th>
+            <th>3:30-4:30</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <!-- MONDAY -->
+        <tr>
+            <td class="day">Monday</td>
+
+            <td><div>CNS</div><div>KNP</div><div>523</div></td>
+            <td><div>TOC</div><div>SHG</div><div>523</div></td>
+
+            <td rowspan="6" class="tea-break">Tea Break</td>
+
+            <td><div>AI</div><div>MJ</div><div>523</div></td>
+            <td><div>SE</div><div>MH</div><div>523</div></td>
+            <td><div>RM</div><div></div><div>523</div></td>
+
+            <td colspan="3" class="free">
+                <div></div><div></div><div></div>
+            </td>
+        </tr>
+
+        <!-- TUESDAY -->
+        <tr>
+            <td class="day">Tuesday</td>
+
+            <td colspan="2" class="free">
+                <div></div><div></div><div></div>
+            </td>
+
+            <td colspan="2" class="free">
+                <div></div><div></div><div></div>
+            </td>
+
+            <td><div>AI</div><div>MJ</div><div>521</div></td>
+            <td><div>SE</div><div>MH</div><div>521</div></td>
+            <td9><div>TOC</div><div>SHG</div><div>521</div></td>
+            <td><div>CNS</div><div>KNP</div><div>521</div></td>
+        </tr>
+
+        <!-- WEDNESDAY -->
+        <tr>
+            <td class="day">Wednesday</td>
+
+            <td><div>RM</div><div></div><div>523</div></td>
+            <td><div>SE</div><div>MH</div><div>523</div></td>
+            <td><div>TOC</div><div>SHG</div><div>523</div></td>
+            <td><div>AI</div><div>MJ</div><div>523</div></td>
+
+            <td class="free"><div>-</div><div></div><div></div></td>
+
+            <td colspan="2" class="lab">
+                <div>WT/CNS Lab</div>
+                <div>B1+B2 / B3+B4</div>
+                <div>503 / 527A</div>
+            </td>
+        </tr>
+
+        <!-- THURSDAY -->
+        <tr>
+            <td class="day">Thursday</td>
+
+            <td class="free"><div>-</div><div></div><div></div></td>
+            <td class="free"><div>-</div><div></div><div></div></td>
+            <td class="free"><div></div><div></div><div></div></td>
+
+            <td class="elective">
+                <div>EVS(O)</div>
+                <div>Online</div>
+                <div>527C</div>
+            </td>
+
+            <td class="free"><div>-</div><div></div><div></div></td>
+            <td class="free"><div>-</div><div></div><div></div></td>
+            <td class="free"><div>-</div><div></div><div></div></td>
+            <td class="free"><div>-</div><div></div><div></div></td>
+        </tr>
+
+        <!-- FRIDAY -->
+        <tr>
+            <td class="day">Friday</td>
+
+            <td colspan="2" class="lab">
+                <div>WT/CNS Lab</div>
+                <div>B3+B4 / B1+B2</div>
+                <div>503 / 527A</div>
+            </td>
+
+            <td class="free"><div></div><div></div><div></div></td>
+
+            <td><div>TOC</div><div>SHG</div><div>527C</div></td>
+            <td><div>CNS</div><div></div><div>527C</div></td>
+
+            <td class="free"><div></div><div></div><div></div></td>
+
+            <td><div>RM</div><div></div><div>527C</div></td>
+            <td><div>SE</div><div>MH</div><div>527C</div></td>
+        </tr>
+
+        <!-- SATURDAY -->
+        <tr>
+            <td class="day">Saturday</td>
+
+            <td class="free"><div></div><div></div><div></div></td>
+            <td class="free"><div></div><div></div><div></div></td>
+            <td class="free"><div></div><div></div><div></div></td>
+            <td class="free"><div></div><div></div><div></div></td>
+            <td class="free"><div></div><div></div><div></div></td>
+            <td class="free"><div></div><div></div><div></div></td>
+            <td class="free"><div></div><div></div><div></div></td>
+            <td class="free"><div></div><div></div><div></div></td>
+        </tr>
+    </tbody>
+</table>
+
+</body>
+</html>
